@@ -63,7 +63,11 @@ int main() {
 // 可以在本文件提供一个简单的 WinMain 入口点，将控制权交给 `main()`。
 // 这样可以在不更改工程设置的情况下解决 “无法解析的外部符号 WinMain” 链接错误。
 #ifdef _WIN32
-INT WINAPI WinMain(HINSTANCE hInstance, HINSTANCE hPrevInstance, LPSTR lpCmdLine, INT nShowCmd)
+INT WINAPI WinMain(
+    _In_ HINSTANCE hInstance,
+    _In_opt_ HINSTANCE hPrevInstance,
+    _In_ LPSTR lpCmdLine,
+    _In_ INT nShowCmd)
 {
     UNREFERENCED_PARAMETER(hInstance);
     UNREFERENCED_PARAMETER(hPrevInstance);
